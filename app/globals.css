@@ -6,10 +6,10 @@
   --color-bg-elevated: #1A1A2E;
   --color-bg-card: rgba(255, 255, 255, 0.03);
 
-  --color-gold-600: #D4A800;
-  --color-gold-500: #FFD700;
-  --color-gold-400: #FFE44D;
-  --color-gold-300: #FFF0A0;
+  --color-gold-600: #E05A0E;
+  --color-gold-500: #FF6A13;
+  --color-gold-400: #FF8A45;
+  --color-gold-300: #FFAA75;
   --color-emerald-900: #005430;
   --color-emerald-700: #047857;
   --color-emerald-500: #10b981;
@@ -38,7 +38,7 @@ body {
 }
 
 ::selection {
-  background: rgba(255, 215, 0, 0.3);
+  background: rgba(255, 106, 19, 0.3);
   color: #F8F8FF;
 }
 
@@ -64,8 +64,8 @@ body {
 .glass-card-hover:hover {
   transform: translateY(-4px);
   background: rgba(255, 255, 255, 0.06);
-  border-color: rgba(255, 215, 0, 0.2);
-  box-shadow: 0 8px 30px rgba(255, 215, 0, 0.08);
+  border-color: rgba(255, 106, 19, 0.2);
+  box-shadow: 0 8px 30px rgba(255, 106, 19, 0.08);
 }
 
 .shimmer {
@@ -106,9 +106,9 @@ body {
   width: 200%;
   height: 200%;
   background:
-    radial-gradient(ellipse at 20% 50%, rgba(255, 215, 0, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 20% 50%, rgba(255, 106, 19, 0.08) 0%, transparent 50%),
     radial-gradient(ellipse at 80% 20%, rgba(16, 185, 129, 0.06) 0%, transparent 50%),
-    radial-gradient(ellipse at 50% 80%, rgba(255, 215, 0, 0.05) 0%, transparent 50%);
+    radial-gradient(ellipse at 50% 80%, rgba(255, 106, 19, 0.05) 0%, transparent 50%);
   animation: mesh-rotate 30s linear infinite;
   pointer-events: none;
 }
@@ -118,7 +118,7 @@ body {
 }
 
 .glow-gold {
-  box-shadow: 0 0 80px rgba(255, 215, 0, 0.15);
+  box-shadow: 0 0 80px rgba(255, 106, 19, 0.15);
 }
 .glow-emerald {
   box-shadow: 0 0 80px rgba(16, 185, 129, 0.15);
@@ -135,7 +135,7 @@ body {
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #FFD700;
+  background: #FF6A13;
 }
 
 .browser-frame {
@@ -170,10 +170,10 @@ input[type="range"]::-webkit-slider-thumb {
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  background: #FFD700;
+  background: #FF6A13;
   cursor: pointer;
   border: 3px solid #0D0D1A;
-  box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+  box-shadow: 0 0 20px rgba(255, 106, 19, 0.4);
   transition: transform 0.15s ease;
 }
 input[type="range"]::-webkit-slider-thumb:hover {
@@ -183,8 +183,8 @@ input[type="range"]::-moz-range-thumb {
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  background: #FFD700;
+  background: #FF6A13;
   cursor: pointer;
   border: 3px solid #0D0D1A;
-  box-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+  box-shadow: 0 0 20px rgba(255, 106, 19, 0.4);
 }

@@ -39,12 +39,12 @@ export default function CTASection() {
             at a significant discount to comparable platforms valued at $12B-$22B.
           </p>
 
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-24 sm:mb-16">
+          <div className="flex items-center justify-center mb-24 sm:mb-16">
             <a
-              href="mailto:will@sharematch.me?subject=Winline%20x%20ShareMatch%20Partnership%20Enquiry"
+              href="#investment"
               className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-gold-500 text-bg-primary font-semibold text-lg hover:bg-gold-400 transition-all duration-300 hover:-translate-y-0.5 shimmer"
             >
-              Express Interest
+              Review Terms
               <svg
                 className="w-5 h-5"
                 fill="none"
@@ -55,15 +55,9 @@ export default function CTASection() {
                   strokeLinecap="round"
                   strokeLinejoin="round"
                   strokeWidth={2}
-                  d="M17 8l4 4m0 0l-4 4m4-4H3"
+                  d="M19 14l-7 7m0 0l-7-7m7 7V3"
                 />
               </svg>
-            </a>
-            <a
-              href="#investment"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-white/10 text-text-secondary font-medium hover:border-gold-500/30 hover:text-text-primary transition-all duration-300"
-            >
-              Review Terms
             </a>
           </div>
         </motion.div>

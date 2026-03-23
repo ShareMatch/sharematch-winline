@@ -277,6 +277,7 @@ export default function InvestmentSection() {
             max={100}
             step={0.5}
             value={sliderPosition}
+            aria-label="Future valuation slider"
             onChange={(e) =>
               setFutureValuation(sliderToValue(Number(e.target.value)))
             }
